@@ -7,7 +7,7 @@ on:
 
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    runs-on: runtime
     defaults:
       run:
         shell: bash
@@ -30,7 +30,7 @@ jobs:
           npm run typecheck
 
   preview:
-    runs-on: ubuntu-latest
+    runs-on: runtime
     defaults:
       run:
         shell: bash
